@@ -1,0 +1,37 @@
+# ===== DADOS SENSÍVEIS — NUNCA ENVIAR =====
+# Bases do SINAN (dados pessoais de pacientes)
+*.dbf
+*.DBF
+*.dbc
+*.zip
+dados_historicos/*
+!dados_historicos/LEIA-ME.md
+dados_backup/
+
+# Banco nominal do painel, pendências e logs (nomes, CPF/CNS, telefone, endereço)
+dados_sifilis*.csv
+pendencias*.csv
+*.csv
+planilha_endereco.xlsx
+
+# Usuários e senhas do login
+usuarios.xlsx
+.~lock.*
+
+# Dados processados e relatórios gerados
+cache/
+*.rds
+*.pdf
+*.html
+*.tmp
+
+# Planilhas fora da pasta modelos/
+/*.xlsx
+
+# ===== Arquivos do R/RStudio =====
+.Rproj.user/
+.Rhistory
+.RData
+.Ruserdata
+rsconnect/
+R_antigo.R/
