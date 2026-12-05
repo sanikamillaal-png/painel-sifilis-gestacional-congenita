@@ -3,6 +3,9 @@
 ### Região de Saúde Norte — NVEPI / DIRAPS | Sala de Situação SDS Norte
 ### Base: SINAN (SIFGENET / SIFICNET) + registro de acompanhamento do painel
 ### Elaborado por Kamilla Araújo Leite - Sanitarista
+### Uma primeira versão deste painel foi elaborada por
+###   Bianca Mayra de Moraes Alves Fragoso — Enfermeira, especialista em
+###   Vigilância em Saúde (UnB/HUB)
 ###
 ### ÍNDICE
 ###   PASSO 1  — Pacotes
